@@ -1,5 +1,10 @@
 # 🚨 CURRENT TEST CANDIDATE — 2026-11-27 — MESSENGER GLOBAL SCHEMA RETRY ROOT CAUSE
 
+## 🚨 NEW OWNER DIAGNOSTIC — 2026-11-28 16:08:36
+
+The latest live event identifies mentor_schools_install as the blocked plugin-wide schema prerequisite (request_action=heartbeat; fail_closed/schema_not_ready). This is a real reported migration blocker, not proof of a Messenger table mismatch. Functional Messenger exchange is owner-confirmed PASS, while retention cleanup remains blocked. The event does not identify the internal false-return branch; likely checks include legacy mentor rows that cannot be reconciled or the mentor-schools table shape. Do not edit working functionality or claim cleanup PASS. Full record: reports/MESSENGER_OWNER_LIVE_FUNCTIONAL_PASS_WARNING_NO_LOG_1.2.4.66.a_2026-11-28.md.
+
+
 ## OWNER LIVE UPDATE 2026-11-28 — SUPERSEDES OLDER MESSENGER SUMMARY
 
 Owner reports sequential live .66.a testing passed for the workflows exercised, including synthetic Messenger send/receive. The schema/retention notice persists but Debugging has no matching Messenger ERROR/WARNING. Message exchange is owner-confirmed PASS; notice and automatic cleanup readiness remain unresolved. Do not call the notice false or claim cleanup PASS. See phase report MESSENGER_OWNER_LIVE_FUNCTIONAL_PASS_WARNING_NO_LOG_1.2.4.66.a_2026-11-28.md.

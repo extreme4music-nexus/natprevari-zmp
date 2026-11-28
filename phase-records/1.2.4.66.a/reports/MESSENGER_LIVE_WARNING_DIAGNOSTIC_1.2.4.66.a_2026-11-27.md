@@ -63,3 +63,7 @@ The migration commit now records the first failing prerequisite in the safe diag
 The owner-provided live snapshot reports Messenger structural compatibility YES, shared marker 1.2.4.53.2 stale, and a pending retry. Review of zmp_competitions_commit_messenger_schema() confirms the marker is shared: it advances only after Messenger, school-profile, school-email, subject-proposal, mentor-school, region-request, and facsimile schema prerequisites pass. The notice therefore does not prove a Messenger table defect.
 
 A retry-dispatch bug was confirmed: the stale marker previously made schema_upgrade_required true and bypassed schema_retry_allowed(), so the five-minute cooldown did not apply on every request. This build removes that bypass. It also logs the first failed prerequisite/install result or marker persistence step as schema_prerequisite_component. Exact live blocker remains unknown until this code runs on the live site.
+
+## New owner event — 2026-11-28 16:08:36
+
+The Owner's new live event identifies mentor_schools_install as the blocked global prerequisite on an admin-ajax heartbeat. This narrows the blocker from an unknown global prerequisite to the mentor-schools installation/reconciliation stage. The event does not expose whether the failure was table shape, the legacy mentor query, a failed per-row ensure_primary/readback/region check, or the final schema recheck. Functional Messenger exchange remains owner-confirmed PASS; automatic retention cleanup remains fail-closed. The supplied event does not contain request payload or message content.
