@@ -1,5 +1,9 @@
 # 🚨 CURRENT OWNER STATUS — 2026-11-27 — READ FIRST
 
+## 🚨 OWNER LIVE UPDATE — 2026-11-28 — SUPERSEDES OLDER MESSENGER STATUS BELOW
+
+The Owner reports sequential live testing of .66.a workflows passed as exercised, including synthetic-profile Messenger send/receive. The Messenger schema/retention notice still appears, but Debugging shows no matching Messenger ERROR or WARNING. Record message exchange as OWNER-CONFIRMED PASS. Keep the notice and automatic cleanup readiness UNRESOLVED: the empty diagnostic does not prove a false positive or prove cleanup works. Preserve currently working functionality; no code, database, retry setting, or server was changed. Full phase acceptance is not inferred from this scoped owner report. Details: reports/MESSENGER_OWNER_LIVE_FUNCTIONAL_PASS_WARNING_NO_LOG_1.2.4.66.a_2026-11-28.md.
+
 **OWNER CONFIRMED: synthetic Moderator message exchange works. Live Messenger diagnostic reports schema compatibility YES, global marker 1.2.4.53.2 stale, and retry pending. This indicates an incomplete plugin-wide schema commit, not a detected Messenger table mismatch. The stale-marker cooldown bypass is fixed; the new build logs schema_prerequisite_component. Live retention cleanup remains unresolved until that blocker is identified and repaired.**
 
 **CURRENT ZIP:** zmp-competitions-1.2.4.66.a-2026-11-27-messenger-root-cause-04.zip — SHA-256 ab8acc203ba040f088c9ef75b70a066fb9779608af69881aec8db1dd96b34127. Evidence: reports/MESSENGER_LIVE_WARNING_DIAGNOSTIC_1.2.4.66.a_2026-11-27.md and reports/MESSENGER_ROOT_CAUSE_RETRY_FIX_ZIP_BUILD_1.2.4.66.a_2026-11-27.md.

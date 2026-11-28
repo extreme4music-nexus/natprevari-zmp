@@ -1,5 +1,9 @@
 # 🚨 STATUS UPDATE — 2026-11-27
 
+## 🚨 OWNER LIVE UPDATE — 2026-11-28 — SUPERSEDES OLDER MESSENGER STATUS BELOW
+
+The Owner reports sequential live testing of .66.a workflows passed as exercised, including synthetic-profile Messenger send/receive. The Messenger schema/retention notice still appears, but Debugging shows no matching Messenger ERROR or WARNING. Record message exchange as OWNER-CONFIRMED PASS. Keep the notice and automatic cleanup readiness UNRESOLVED: the empty diagnostic does not prove a false positive or prove cleanup works. Preserve currently working functionality; no code, database, retry setting, or server was changed. Full phase acceptance is not inferred from this scoped owner report. Details: reports/MESSENGER_OWNER_LIVE_FUNCTIONAL_PASS_WARNING_NO_LOG_1.2.4.66.a_2026-11-28.md.
+
 # 🚨 CURRENT MESSENGER SCHEMA UPDATE — 2026-11-27
 
 **OWNER CONFIRMED: synthetic Moderator message exchange works. Live diagnostic shows Messenger tables/columns/indexes are compatible, but the shared database marker remains 1.2.4.53.2 and a schema retry is pending. The Messenger notice is therefore caused by an incomplete plugin-wide schema commit, not a detected Messenger table mismatch. Exact blocker is not yet known.**

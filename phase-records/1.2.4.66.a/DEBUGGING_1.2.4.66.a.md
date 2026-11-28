@@ -1,5 +1,9 @@
 # 🚨 CURRENT OWNER STATUS — 2026-11-27 — READ FIRST
 
+## 🚨 OWNER LIVE UPDATE — 2026-11-28 — SUPERSEDES OLDER MESSENGER STATUS BELOW
+
+The Owner reports sequential live testing of .66.a workflows passed as exercised, including synthetic-profile Messenger send/receive. The Messenger schema/retention notice still appears, but Debugging shows no matching Messenger ERROR or WARNING. Record message exchange as OWNER-CONFIRMED PASS. Keep the notice and automatic cleanup readiness UNRESOLVED: the empty diagnostic does not prove a false positive or prove cleanup works. Preserve currently working functionality; no code, database, retry setting, or server was changed. Full phase acceptance is not inferred from this scoped owner report. Details: reports/MESSENGER_OWNER_LIVE_FUNCTIONAL_PASS_WARNING_NO_LOG_1.2.4.66.a_2026-11-28.md.
+
 **EVERY ZMP MEMBER MUST HAVE `subscriber`. `zmp_teacher` IS OPTIONAL AND ADDITIVE; ANY MEMBER MAY ALSO HAVE IT WITHOUT BREAKING OTHER ROLES OR PLUGIN FEATURES. THE PRESIDENT MUST ALWAYS HAVE BOTH `subscriber` AND `zmp_teacher`.**
 
 **HISTORICAL STATUS SNAPSHOT — 2026-11-26. CURRENT MESSENGER FINDING — 2026-11-27: Messenger structural compatibility is YES, but the shared database marker is stale and global migration retry is pending. Do not diagnose a Messenger table defect from this notice alone. The new build logs schema_prerequisite_component; see reports/MESSENGER_LIVE_WARNING_DIAGNOSTIC_1.2.4.66.a_2026-11-27.md.**

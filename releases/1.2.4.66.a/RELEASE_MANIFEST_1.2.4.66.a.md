@@ -1,12 +1,17 @@
 # 🚨 CURRENT TEST CANDIDATE — 2026-11-27 — MESSENGER GLOBAL SCHEMA RETRY ROOT CAUSE
 
+## OWNER LIVE UPDATE 2026-11-28 — SUPERSEDES OLDER MESSENGER SUMMARY
+
+Owner reports sequential live .66.a testing passed for the workflows exercised, including synthetic Messenger send/receive. The schema/retention notice persists but Debugging has no matching Messenger ERROR/WARNING. Message exchange is owner-confirmed PASS; notice and automatic cleanup readiness remain unresolved. Do not call the notice false or claim cleanup PASS. See phase report MESSENGER_OWNER_LIVE_FUNCTIONAL_PASS_WARNING_NO_LOG_1.2.4.66.a_2026-11-28.md.
+
+
 **OWNER DIAGNOSTIC: Messenger tables, columns and indexes are compatible, but the shared schema marker is stale at 1.2.4.53.2 and the global migration retry is pending. This is not evidence of a Messenger table mismatch. The global schema commit is blocked by an unidentified prerequisite; the old stored school-profile/email events are clues only.**
 
 **SOURCE FIX:** stale database markers no longer bypass the five-minute cooldown. The migration commit now logs the first failing install/schema prerequisite or marker persistence step as schema_prerequisite_component. The diagnostic button remains read-only. No database marker was forced current, and no production message/user data was changed.
 
 - ZIP: ZIP/zmp-competitions-1.2.4.66.a-2026-11-27-messenger-root-cause-04.zip
 - SHA-256: ab8acc203ba040f088c9ef75b70a066fb9779608af69881aec8db1dd96b34127; size 7,043,241 bytes; runtime files 2,244.
-- GitHub source/documentation sync and readback: PASS at ersion/1.2.4.66.a, commit 2d102f95b3526ca24977d5f99d776fe2351e384c; the binary ZIP is local-only and is not present in the GitHub branch.
+- GitHub source/documentation sync and readback: PASS at version/1.2.4.66.a, commit 2d102f95b3526ca24977d5f99d776fe2351e384c; the binary ZIP is local-only and is not present in the GitHub branch.
 - Archive integrity: PASS; exact runtime path parity: 2,244/2,244 PASS.
 - SHA-256 source/archive inventory: HASHES/SHA256_MESSENGER_ROOT_CAUSE_2026-11-27.txt.
 - PHP syntax: 4/4 changed runtime files PASS.
@@ -105,3 +110,5 @@ This manifest's ZIP and full-regression evidence predate the President appointme
 - Focused President eligibility test PASS 18/18. This is an installable owner test candidate, not a claim that the full current-source phase regression is complete. Item 6 and owner installation/visual validation remain open. GitHub readback PASS at commit ed434feabfcf965c0ed873a0eb39eaad892db803; the remote ZIP SHA-256 matches the candidate.
 - Detailed evidence: `03_PHASES/zmp-competitions-1.2.4.66.a/reports/PRESIDENT_APPOINTMENT_ROLE_POLICY_ZIP_BUILD_1.2.4.66.a_2026-11-26.md`.
 - An intermediate archive named zmp-competitions-1.2.4.66.a-2026-11-26-president-appointment.zip is not the current candidate. That role-policy candidate is superseded; use the current candidate at the top of this manifest.
+
+Owner live update hash inventory: HASHES/SHA256_MESSENGER_OWNER_LIVE_UPDATE_2026-11-28.txt.
